@@ -1,0 +1,13 @@
+{
+  "number": 55,
+  "url": "https://github.com/hoanglan9569/qa-automation-challenge/actions/runs/46412331102",
+  "trigger": "nightly",
+  "sha": "c6b8f304f8fa2e06027dee03d25bdcd78324c3af",
+  "subject": "Keep the vendored Playwright lint copy out of Prettier",
+  "startTime": "2026-11-30T11:46:17.813Z",
+  "duration": 189501.6650390625,
+  "passed": 100,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0
+}
