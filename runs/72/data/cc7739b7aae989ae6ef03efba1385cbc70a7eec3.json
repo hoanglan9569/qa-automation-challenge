@@ -1,0 +1,198 @@
+{
+    "metrics": {
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "http_req_waiting": {
+            "min": 62.463127,
+            "med": 73.4790115,
+            "max": 167.986215,
+            "p(90)": 85.5185077,
+            "p(95)": 88.61385405,
+            "avg": 75.991816703125
+        },
+        "iterations": {
+            "count": 30,
+            "rate": 1.9493831738466185
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "http_req_receiving": {
+            "med": 0.09170500000000001,
+            "max": 0.881167,
+            "p(90)": 0.5253708,
+            "p(95)": 0.6524173499999998,
+            "avg": 0.206510796875,
+            "min": 0.041247
+        },
+        "http_req_connecting": {
+            "avg": 0.593077015625,
+            "min": 0,
+            "med": 0,
+            "max": 13.157252,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "iteration_duration": {
+            "p(90)": 166.8384909,
+            "p(95)": 183.5976834,
+            "avg": 153.2147652,
+            "min": 132.253153,
+            "med": 148.71506,
+            "max": 239.759478
+        },
+        "http_req_duration{name:view}": {
+            "p(90)": 77.67682740000001,
+            "p(95)": 79.5417342,
+            "avg": 73.0638996,
+            "min": 62.598068,
+            "med": 69.0801045,
+            "max": 168.134553,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "http_reqs": {
+            "rate": 4.158684104206119,
+            "count": 64
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 17.828232,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.7703453906250001
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 88.83569645,
+            "avg": 76.27349817187499,
+            "min": 62.598068,
+            "med": 73.655752,
+            "max": 168.134553,
+            "p(90)": 85.71159279999999
+        },
+        "http_req_blocked": {
+            "med": 0.00030500000000000004,
+            "max": 31.092545,
+            "p(90)": 0.0005797,
+            "p(95)": 0.0007306,
+            "avg": 1.3774148437500007,
+            "min": 0.000189
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 64,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{name:warmup}": {
+            "max": 104.689113,
+            "p(90)": 99.57362040000001,
+            "p(95)": 102.1313667,
+            "avg": 89.48448350000001,
+            "min": 78.694625,
+            "med": 87.277098,
+            "thresholds": {
+                "max>=0": false
+            }
+        },
+        "data_received": {
+            "count": 126044,
+            "rate": 8190.268425477439
+        },
+        "http_req_sending": {
+            "avg": 0.07517067187500001,
+            "min": 0.017364,
+            "med": 0.077627,
+            "max": 0.139611,
+            "p(90)": 0.0981856,
+            "p(95)": 0.10166534999999999
+        },
+        "http_req_duration{name:entries}": {
+            "min": 67.851679,
+            "med": 75.62057999999999,
+            "max": 116.116017,
+            "p(90)": 85.5119584,
+            "p(95)": 87.59106589999999,
+            "avg": 77.72163203333336,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "data_sent": {
+            "count": 11966,
+            "rate": 777.543968608288
+        },
+        "http_req_duration": {
+            "p(95)": 88.83569645,
+            "avg": 76.27349817187499,
+            "min": 62.598068,
+            "med": 73.655752,
+            "max": 168.134553,
+            "p(90)": 85.71159279999999
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 64,
+            "thresholds": {
+                "rate>=0.99": false
+            },
+            "value": 1
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "catalog lists products": {
+                            "name": "catalog lists products",
+                            "path": "::setup::catalog lists products",
+                            "id": "1b167e909e440fdd1b42a0132beed1a2",
+                            "passes": 2,
+                            "fails": 0
+                        },
+                        "product has a title and a price": {
+                            "fails": 0,
+                            "name": "product has a title and a price",
+                            "path": "::setup::product has a title and a price",
+                            "id": "98dea1bde18eb4387a173b7c9e30dfc9",
+                            "passes": 2
+                        }
+                    },
+                "name": "setup"
+            }
+        },
+        "checks": {
+            "catalog lists products": {
+                "id": "9b101fc49b2a3feced281020cd8efb24",
+                "passes": 30,
+                "fails": 0,
+                "name": "catalog lists products",
+                "path": "::catalog lists products"
+            },
+            "product has a title and a price": {
+                "name": "product has a title and a price",
+                "path": "::product has a title and a price",
+                "id": "69f0c14497a8d50baf3acab5c72c79e5",
+                "passes": 30,
+                "fails": 0
+            }
+        }
+    }
+}

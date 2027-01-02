@@ -1,0 +1,198 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "catalog lists products": {
+                            "name": "catalog lists products",
+                            "path": "::setup::catalog lists products",
+                            "id": "1b167e909e440fdd1b42a0132beed1a2",
+                            "passes": 2,
+                            "fails": 0
+                        },
+                        "product has a title and a price": {
+                            "name": "product has a title and a price",
+                            "path": "::setup::product has a title and a price",
+                            "id": "98dea1bde18eb4387a173b7c9e30dfc9",
+                            "passes": 2,
+                            "fails": 0
+                        }
+                    },
+                "name": "setup",
+                "path": "::setup"
+            }
+        },
+        "checks": {
+            "catalog lists products": {
+                "name": "catalog lists products",
+                "path": "::catalog lists products",
+                "id": "9b101fc49b2a3feced281020cd8efb24",
+                "passes": 31,
+                "fails": 0
+            },
+            "product has a title and a price": {
+                "name": "product has a title and a price",
+                "path": "::product has a title and a price",
+                "id": "69f0c14497a8d50baf3acab5c72c79e5",
+                "passes": 31,
+                "fails": 0
+            }
+        }
+    },
+    "metrics": {
+        "checks": {
+            "passes": 66,
+            "fails": 0,
+            "thresholds": {
+                "rate>=0.99": false
+            },
+            "value": 1
+        },
+        "http_req_connecting": {
+            "max": 7.108309,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.24138493939393937,
+            "min": 0,
+            "med": 0
+        },
+        "vus": {
+            "value": 1,
+            "min": 0,
+            "max": 1
+        },
+        "iterations": {
+            "count": 31,
+            "rate": 2.0012587484997946
+        },
+        "http_req_duration{name:entries}": {
+            "p(95)": 293.424131,
+            "avg": 116.72122709677417,
+            "min": 70.372482,
+            "med": 83.649976,
+            "max": 385.585365,
+            "p(90)": 185.897991,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "http_req_duration{expected_response:true}": {
+            "med": 78.47781599999999,
+            "max": 385.585365,
+            "p(90)": 218.63425,
+            "p(95)": 282.85825925,
+            "avg": 108.70409951515151,
+            "min": 64.960747
+        },
+        "http_req_tls_handshaking": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.3170932272727273,
+            "min": 0,
+            "med": 0,
+            "max": 10.946863
+        },
+        "http_req_sending": {
+            "p(95)": 0.11293399999999999,
+            "avg": 0.08224022727272726,
+            "min": 0.032937,
+            "med": 0.085354,
+            "max": 0.127005,
+            "p(90)": 0.106291
+        },
+        "http_req_duration{name:warmup}": {
+            "med": 74.7160495,
+            "max": 107.314094,
+            "p(90)": 98.09629100000001,
+            "p(95)": 102.70519249999998,
+            "avg": 80.84859999999999,
+            "min": 66.648207,
+            "thresholds": {
+                "max>=0": false
+            }
+        },
+        "http_req_duration": {
+            "med": 78.47781599999999,
+            "max": 385.585365,
+            "p(90)": 218.63425,
+            "p(95)": 282.85825925,
+            "avg": 108.70409951515151,
+            "min": 64.960747
+        },
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "http_req_duration{name:view}": {
+            "min": 64.960747,
+            "med": 73.374346,
+            "max": 341.573223,
+            "p(90)": 251.370509,
+            "p(95)": 269.52245600000003,
+            "avg": 104.28122993548386,
+            "thresholds": {
+                "p(95)<2000": false,
+                "med<500": false
+            }
+        },
+        "data_sent": {
+            "rate": 785.0744400163227,
+            "count": 12161
+        },
+        "iteration_duration": {
+            "avg": 222.4489933225807,
+            "min": 137.691635,
+            "med": 161.736635,
+            "max": 654.016254,
+            "p(90)": 420.698344,
+            "p(95)": 555.9684215
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 66,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_waiting": {
+            "min": 64.828345,
+            "med": 78.2915955,
+            "max": 385.384766,
+            "p(90)": 218.4451895,
+            "p(95)": 282.60258775,
+            "avg": 108.50685477272728
+        },
+        "http_req_receiving": {
+            "p(90)": 0.19884600000000002,
+            "p(95)": 0.27975075000000005,
+            "avg": 0.11500451515151511,
+            "min": 0.032428,
+            "med": 0.09174199999999999,
+            "max": 0.327866
+        },
+        "data_received": {
+            "count": 129620,
+            "rate": 8367.843838082044
+        },
+        "http_reqs": {
+            "count": 66,
+            "rate": 4.2607444322898855
+        },
+        "http_req_blocked": {
+            "med": 0.00038,
+            "max": 18.187101,
+            "p(90)": 0.000603,
+            "p(95)": 0.00084575,
+            "avg": 0.5826928484848481,
+            "min": 0.000254
+        }
+    }
+}

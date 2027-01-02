@@ -1,0 +1,198 @@
+{
+    "metrics": {
+        "http_req_duration": {
+            "p(90)": 63.167042800000004,
+            "p(95)": 69.14301889999999,
+            "avg": 56.474046828125005,
+            "min": 46.961807,
+            "med": 55.568998500000006,
+            "max": 76.596021
+        },
+        "http_req_receiving": {
+            "avg": 0.5278028749999999,
+            "min": 0.061271,
+            "med": 0.170838,
+            "max": 1.354372,
+            "p(90)": 1.2377778,
+            "p(95)": 1.2638819499999998
+        },
+        "data_sent": {
+            "count": 11966,
+            "rate": 784.4428841435962
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        },
+        "iterations": {
+            "count": 30,
+            "rate": 1.9666794688540772
+        },
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "http_req_waiting": {
+            "max": 75.651241,
+            "p(90)": 62.389867,
+            "p(95)": 68.03768079999998,
+            "avg": 55.861465734374995,
+            "min": 46.83369,
+            "med": 54.3601805
+        },
+        "iteration_duration": {
+            "avg": 116.75406013333333,
+            "min": 103.039646,
+            "med": 113.428985,
+            "max": 156.703395,
+            "p(90)": 128.04034130000002,
+            "p(95)": 141.41118419999995
+        },
+        "http_req_duration{name:warmup}": {
+            "avg": 53.028084,
+            "min": 46.961807,
+            "med": 53.3666465,
+            "max": 58.417236,
+            "p(90)": 57.8810256,
+            "p(95)": 58.1491308,
+            "thresholds": {
+                "max>=0": false
+            }
+        },
+        "http_req_duration{name:entries}": {
+            "avg": 61.38377520000001,
+            "min": 54.856293,
+            "med": 60.185387,
+            "max": 76.596021,
+            "p(90)": 66.1389134,
+            "p(95)": 73.50503809999998,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "http_req_blocked": {
+            "avg": 1.9315455312499996,
+            "min": 0.000245,
+            "med": 0.0004485,
+            "max": 42.78116,
+            "p(90)": 0.0007170000000000001,
+            "p(95)": 0.0010082499999999987
+        },
+        "http_req_connecting": {
+            "avg": 0.7298072343750001,
+            "min": 0,
+            "med": 0,
+            "max": 18.147957,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_tls_handshaking": {
+            "avg": 1.176512828125,
+            "min": 0,
+            "med": 0,
+            "max": 26.578461,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_duration{name:view}": {
+            "min": 47.431918,
+            "med": 50.8334395,
+            "max": 74.471112,
+            "p(90)": 54.935846600000005,
+            "p(95)": 58.70915614999999,
+            "avg": 52.02378016666667,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 64,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_reqs": {
+            "count": 64,
+            "rate": 4.195582866888698
+        },
+        "checks": {
+            "passes": 64,
+            "fails": 0,
+            "thresholds": {
+                "rate>=0.99": false
+            },
+            "value": 1
+        },
+        "http_req_sending": {
+            "avg": 0.08477821875000001,
+            "min": 0.036864,
+            "med": 0.0836855,
+            "max": 0.226814,
+            "p(90)": 0.1019473,
+            "p(95)": 0.11642069999999995
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 56.474046828125005,
+            "min": 46.961807,
+            "med": 55.568998500000006,
+            "max": 76.596021,
+            "p(90)": 63.167042800000004,
+            "p(95)": 69.14301889999999
+        },
+        "data_received": {
+            "count": 126126,
+            "rate": 8268.31382295631
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "catalog lists products": {
+                            "name": "catalog lists products",
+                            "path": "::setup::catalog lists products",
+                            "id": "1b167e909e440fdd1b42a0132beed1a2",
+                            "passes": 2,
+                            "fails": 0
+                        },
+                        "product has a title and a price": {
+                            "id": "98dea1bde18eb4387a173b7c9e30dfc9",
+                            "passes": 2,
+                            "fails": 0,
+                            "name": "product has a title and a price",
+                            "path": "::setup::product has a title and a price"
+                        }
+                    },
+                "name": "setup",
+                "path": "::setup"
+            }
+        },
+        "checks": {
+            "catalog lists products": {
+                "name": "catalog lists products",
+                "path": "::catalog lists products",
+                "id": "9b101fc49b2a3feced281020cd8efb24",
+                "passes": 30,
+                "fails": 0
+            },
+            "product has a title and a price": {
+                "path": "::product has a title and a price",
+                "id": "69f0c14497a8d50baf3acab5c72c79e5",
+                "passes": 30,
+                "fails": 0,
+                "name": "product has a title and a price"
+            }
+        }
+    }
+}

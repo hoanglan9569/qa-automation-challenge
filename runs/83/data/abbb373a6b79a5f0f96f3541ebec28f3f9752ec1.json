@@ -1,0 +1,210 @@
+{
+    "metrics": {
+        "http_reqs": {
+            "count": 352,
+            "rate": 22.63546802317897
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0.24321196875,
+            "min": 0,
+            "med": 0,
+            "max": 29.946587,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_receiving": {
+            "avg": 0.16700183806818175,
+            "min": 0.010235,
+            "med": 0.1413585,
+            "max": 0.649125,
+            "p(90)": 0.35785160000000016,
+            "p(95)": 0.4363882
+        },
+        "http_req_duration{name:warmup}": {
+            "p(95)": 100.59070175,
+            "avg": 75.67464000000001,
+            "min": 49.413489,
+            "med": 72.16839200000001,
+            "max": 130.309594,
+            "p(90)": 96.1860905,
+            "thresholds": {
+                "max>=0": false
+            }
+        },
+        "data_sent": {
+            "count": 40045,
+            "rate": 2575.106014171028
+        },
+        "http_req_connecting": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.23043266477272725,
+            "min": 0,
+            "med": 0,
+            "max": 29.499619
+        },
+        "vus": {
+            "max": 0,
+            "value": 0,
+            "min": 0
+        },
+        "http_req_duration": {
+            "med": 65.540119,
+            "max": 404.070234,
+            "p(90)": 111.54957880000005,
+            "p(95)": 132.20885499999994,
+            "avg": 75.83237036647722,
+            "min": 41.872593
+        },
+        "cart_page": {
+            "avg": 242,
+            "min": 186,
+            "med": 214,
+            "max": 498,
+            "p(90)": 294,
+            "p(95)": 303.34999999999997,
+            "thresholds": {
+                "med<1500": false,
+                "p(95)<3500": false
+            }
+        },
+        "checks": {
+            "passes": 64,
+            "fails": 0,
+            "thresholds": {
+                "rate>=0.99": false
+            },
+            "value": 1
+        },
+        "data_received": {
+            "count": 192594,
+            "rate": 12384.816274023098
+        },
+        "iteration_duration": {
+            "min": 186.255471,
+            "med": 213.880319,
+            "max": 497.702368,
+            "p(90)": 294.50678109999996,
+            "p(95)": 303.56646524999996,
+            "avg": 242.12187153333332
+        },
+        "http_req_sending": {
+            "max": 0.196664,
+            "p(90)": 0.135304,
+            "p(95)": 0.149736,
+            "avg": 0.0750040738636364,
+            "min": 0.016195,
+            "med": 0.068748
+        },
+        "http_req_blocked": {
+            "p(90)": 0.0005700000000000003,
+            "p(95)": 0.00103595,
+            "avg": 0.47761207386363597,
+            "min": 0.00006,
+            "med": 0.000151,
+            "max": 60.447556
+        },
+        "vus_max": {
+            "value": 2,
+            "min": 2,
+            "max": 2
+        },
+        "iterations": {
+            "count": 30,
+            "rate": 1.9291592065209349
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 352,
+            "thresholds": {
+                "rate<=0.01": false
+            },
+            "value": 0
+        },
+        "http_req_waiting": {
+            "p(90)": 111.24689190000004,
+            "p(95)": 131.84431139999995,
+            "avg": 75.59036445454538,
+            "min": 41.714006,
+            "med": 65.2628115,
+            "max": 403.865773
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 132.20885499999994,
+            "avg": 75.83237036647722,
+            "min": 41.872593,
+            "med": 65.540119,
+            "max": 404.070234,
+            "p(90)": 111.54957880000005
+        },
+        "http_req_duration{name:viewcart}": {
+            "avg": 77.55277159999999,
+            "min": 53.620283,
+            "med": 73.228071,
+            "max": 156.82163,
+            "p(90)": 97.1631905,
+            "p(95)": 118.98246069999989,
+            "thresholds": {
+                "med<500": false,
+                "p(95)<2000": false
+            }
+        },
+        "http_req_duration{name:view}": {
+            "p(90)": 112.68946940000001,
+            "p(95)": 136.39437670000007,
+            "avg": 75.67189713666663,
+            "min": 41.872593,
+            "med": 63.3565675,
+            "max": 404.070234,
+            "thresholds": {
+                "p(95)<2000": false,
+                "med<500": false
+            }
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "checks": {
+                    "cart holds the 10 seeded lines": {
+                        "name": "cart holds the 10 seeded lines",
+                        "path": "::setup::cart holds the 10 seeded lines",
+                        "id": "2c8cbe4273e8a81397e35ba0dbbc1538",
+                        "passes": 2,
+                        "fails": 0
+                    },
+                    "every line resolves to a product": {
+                        "fails": 0,
+                        "name": "every line resolves to a product",
+                        "path": "::setup::every line resolves to a product",
+                        "id": "8e67ba4ebc626f5c0ed88b63ccbfdcb6",
+                        "passes": 2
+                    }
+                },
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {}
+            }
+        },
+        "checks": {
+            "cart holds the 10 seeded lines": {
+                "name": "cart holds the 10 seeded lines",
+                "path": "::cart holds the 10 seeded lines",
+                "id": "5ba06a6a4132f629f0a7856aa0fff391",
+                "passes": 30,
+                "fails": 0
+            },
+            "every line resolves to a product": {
+                "passes": 30,
+                "fails": 0,
+                "name": "every line resolves to a product",
+                "path": "::every line resolves to a product",
+                "id": "47c3301cafb2e50e62aebc6a4b3cabbc"
+            }
+        }
+    }
+}
